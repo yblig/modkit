@@ -1,0 +1,10 @@
+{
+  "appId": "com.yblig.modkit",
+  "appName": "ModKit",
+  "webDir": "dist",
+  "android": { "backgroundColor": "#080B0A" },
+  "plugins": {
+    "SplashScreen": { "launchShowDuration": 600, "launchAutoHide": true, "showSpinner": false },
+    "SystemBars": { "insetsHandling": "css", "hidden": false }
+  }
+}

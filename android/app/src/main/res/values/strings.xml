@@ -1,0 +1,8 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">ModKit</string>
+    <string name="title_activity_main">ModKit</string>
+    <string name="package_name">com.yblig.modkit</string>
+    <string name="custom_url_scheme">com.yblig.modkit</string>
+    <string name="acc_desc">Mesin ModKit: ngedeteksi app yang lagi kebuka biar mod kamu (rotasi, filter, skip iklan, kunci app, tombol melayang) bisa jalan. ModKit ga ngirim data apa pun keluar HP.</string>
+</resources>
